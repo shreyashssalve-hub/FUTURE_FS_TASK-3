@@ -1,0 +1,74 @@
+body{
+font-family:Arial;
+margin:0;
+background:#fafafa;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+padding:20px;
+background:#333;
+color:white;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+}
+
+.hero{
+text-align:center;
+padding:120px;
+background:url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0") center/cover;
+color:white;
+}
+
+button{
+padding:10px 20px;
+background:#ff6600;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+.menu{
+display:flex;
+gap:20px;
+justify-content:center;
+padding:40px;
+flex-wrap:wrap;
+}
+
+.item{
+background:white;
+padding:20px;
+border-radius:10px;
+width:200px;
+text-align:center;
+}
+
+.item img{
+width:100%;
+border-radius:10px;
+}
+
+section{
+padding:40px;
+text-align:center;
+}
+
+form input{
+display:block;
+margin:10px auto;
+padding:10px;
+width:250px;
+}
+
+footer{
+background:#333;
+color:white;
+text-align:center;
+padding:15px;
+}
